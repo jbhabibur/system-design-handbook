@@ -73,3 +73,9 @@ When your application is ready for real users, keeping it on a local computer is
 - **Process:** Instead of buying hardware, developers rent virtualized server space from hyper-scale Cloud Service Providers.
 - **Popular Platforms:** Amazon Web Services (AWS), Google Cloud Platform (GCP), Microsoft Azure, or simpler platform-as-a-service (PaaS) providers like Vercel, Render, Heroku, and DigitalOcean.
 - **Why it's preferred:** Highly cost-effective (Pay-as-you-go model), handles automated scaling when traffic spikes, and eliminates physical hardware maintenance entirely.
+
+> If you have read the full topic, the first question in your mind will be: **'How will I find the server computer?'**
+>
+> As soon as we start giving the answer to this, concepts like **IP addresses**, **domain names**, and **DNS** come into play, which we will learn on the next chapter.
+>
+> 👉 **[Go to the next chapter by clicking the link](./networking-fundamentals/README.md)**
