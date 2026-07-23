@@ -35,8 +35,8 @@ A simple guide explaining the core concepts of how devices find and communicate 
 - **What it does:** It works like a giant phone book for the internet. When you type a domain name into your browser (like `youtube.com`), your computer doesn't know its underlying IP address. DNS translates that domain name into the correct IP address so the website can load on your device.
 - **Simple Analogy:** On your phone, you save a contact by a name (like "Rahim") and tap it to call, while your phone dials the actual 11-digit number behind the scenes. Similarly, DNS finds and connects the right IP address behind the name you type.
 
-> If you have read the full topic, the first question in your mind will be: **'How will I find the server computer?'**
+> If you have read the full topic, there are some interesting concepts:
 >
-> As soon as we start giving the answer to this, concepts like **IP addresses**, **domain names**, and **DNS** come into play, which we will learn on the next chapter.
+> **Fun Fact:** The browser sometimes never talks directly to the server; a proxy server sits in between to client and server!
 >
 > 👉 **[Go to the next chapter by clicking the link](./networking-fundamentals/README.md)**

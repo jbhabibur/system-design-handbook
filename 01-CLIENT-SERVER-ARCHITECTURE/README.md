@@ -78,4 +78,4 @@ When your application is ready for real users, keeping it on a local computer is
 >
 > As soon as we start giving the answer to this, concepts like **IP addresses**, **domain names**, and **DNS** come into play, which we will learn on the next chapter.
 >
-> 👉 **[Go to the next chapter by clicking the link](./networking-fundamentals/README.md)**
+> 👉 **[Go to the next chapter by clicking the link](../02-IP_ADDRESS-DOMAIN_NAME-DNS/README.md)**
